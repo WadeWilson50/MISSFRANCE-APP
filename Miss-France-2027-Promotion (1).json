@@ -1,0 +1,254 @@
+{
+  "editionTitle": "Miss France 2027",
+  "candidates": [
+    {
+      "id": 1,
+      "region": "Miss Alsace",
+      "name": "Chiara Blazevic",
+      "age": "24 ans",
+      "height": "1,76 m",
+      "photo": "https://miss-france.fr/media/optimized/aa6327759a09c205e0532c74-960.webp"
+    },
+    {
+      "id": 2,
+      "region": "Miss Aquitaine",
+      "name": "Solène Videau",
+      "age": "22 ans",
+      "height": "1,74 m",
+      "photo": "https://miss-france.fr/media/optimized/edaa9972a19c9f2be5c0a279-960.webp"
+    },
+    {
+      "id": 3,
+      "region": "Miss Auvergne",
+      "name": "Lina Berthelier",
+      "age": "24 ans",
+      "height": "1,73 m",
+      "photo": "https://miss-france.fr/media/optimized/ab6681acb8ea15998cb3c64c-960.webp"
+    },
+    {
+      "id": 4,
+      "region": "Miss Bourgogne",
+      "name": "Ilona Perrot",
+      "age": "23 ans",
+      "height": "1,76 m",
+      "photo": "https://miss-france.fr/media/optimized/c122f03851a5758bb3a4fcc7-960.webp"
+    },
+    {
+      "id": 5,
+      "region": "Miss Bretagne",
+      "name": "Margot Ferré",
+      "age": "20 ans",
+      "height": "1,71 m",
+      "photo": "https://miss-france.fr/media/optimized/68913f4b2f41d1f8d761378c-960.webp"
+    },
+    {
+      "id": 6,
+      "region": "Miss Centre-Val de Loire",
+      "name": "Justine Bourrelier",
+      "age": "26 ans",
+      "height": "1,76 m",
+      "photo": "https://miss-france.fr/media/optimized/76cff27afb23e251d7a85e2b-960.webp"
+    },
+    {
+      "id": 7,
+      "region": "Miss Champagne-Ardenne",
+      "name": "Céline Leduc",
+      "age": "24 ans",
+      "height": "1,83 m",
+      "photo": "https://miss-france.fr/media/optimized/c7f9e50a844c7ccac92f7d2a-960.webp"
+    },
+    {
+      "id": 8,
+      "region": "Miss Corse",
+      "name": "Satine Nomary",
+      "age": "20 ans",
+      "height": "1,76 m",
+      "photo": "https://miss-france.fr/media/optimized/bcf4a197730a0e3b38abdff6-960.webp"
+    },
+    {
+      "id": 9,
+      "region": "Miss Côte D’Azur",
+      "name": "May Haoues",
+      "age": "19 ans",
+      "height": "1,74 m",
+      "photo": "https://miss-france.fr/media/optimized/eb22b62f18faeb3173ce26c6-960.webp"
+    },
+    {
+      "id": 10,
+      "region": "Miss Franche-Comté",
+      "name": "Emma Ninot",
+      "age": "21 ans",
+      "height": "1,74 m",
+      "photo": "https://miss-france.fr/media/optimized/a50a792f30ea3c2919998aaf-960.webp"
+    },
+    {
+      "id": 11,
+      "region": "Miss Guadeloupe",
+      "name": "Julia Désirée",
+      "age": "20 ans",
+      "height": "1,81 m",
+      "photo": "https://miss-france.fr/media/optimized/4a609a79abbb4419b2c83bf3-960.webp"
+    },
+    {
+      "id": 12,
+      "region": "Miss Guyane",
+      "name": "Sandra Justine",
+      "age": "23 ans",
+      "height": "1,77 m",
+      "photo": "https://miss-france.fr/media/optimized/521a500c071f5d24b85d3e1d-960.webp"
+    },
+    {
+      "id": 13,
+      "region": "Miss Île-De-France",
+      "name": "Camilla Alash",
+      "age": "24 ans",
+      "height": "1,81 m",
+      "photo": "https://miss-france.fr/media/optimized/f2abac8bf523ffe1f115883c-960.webp"
+    },
+    {
+      "id": 14,
+      "region": "Miss Languedoc",
+      "name": "Candice Gauch",
+      "age": "29 ans",
+      "height": "1,76 m",
+      "photo": "https://miss-france.fr/media/optimized/de8c67258707fd1cfa03f47b-960.webp"
+    },
+    {
+      "id": 15,
+      "region": "Miss Limousin",
+      "name": "Elise Escuriol",
+      "age": "22 ans",
+      "height": "1,74 m",
+      "photo": "https://miss-france.fr/media/optimized/8b5f09654ef80fde83a8687b-960.webp"
+    },
+    {
+      "id": 16,
+      "region": "Miss Lorraine",
+      "name": "Léane Froment",
+      "age": "21 ans",
+      "height": "1,72 m",
+      "photo": "https://miss-france.fr/media/optimized/24da8e7a81fcc44fb54b37e7-960.webp"
+    },
+    {
+      "id": 17,
+      "region": "Miss Alycia Lucéa-Merlin — Martinique",
+      "name": "Maureen",
+      "age": "",
+      "height": "",
+      "photo": "https://miss-france.fr/media/optimized/4d3a07e3138dc9bca570879d-960.webp"
+    },
+    {
+      "id": 18,
+      "region": "Miss Mayotte",
+      "name": "Emma Saïd Issouf",
+      "age": "24 ans",
+      "height": "1,76 m",
+      "photo": "https://miss-france.fr/media/optimized/599b8ef668616b5926576545-960.webp"
+    },
+    {
+      "id": 19,
+      "region": "Miss Midi-Pyrénées",
+      "name": "Carla Rachail",
+      "age": "23 ans",
+      "height": "1,73 m",
+      "photo": "https://miss-france.fr/media/optimized/afdeda01d9037a012053e1d6-960.webp"
+    },
+    {
+      "id": 20,
+      "region": "Miss Nord-Pas-De-Calais",
+      "name": "Shana Mendes",
+      "age": "18 ans",
+      "height": "1,75 m",
+      "photo": "https://miss-france.fr/media/optimized/3115a34ab92194d0695ef93e-960.webp"
+    },
+    {
+      "id": 21,
+      "region": "Miss Normandie",
+      "name": "Pauline Gourlez",
+      "age": "22 ans",
+      "height": "1,71 m",
+      "photo": "https://miss-france.fr/media/optimized/0cc1340d44354283ef572436-960.webp"
+    },
+    {
+      "id": 22,
+      "region": "Miss Nouvelle-Calédonie",
+      "name": "Lana Prost",
+      "age": "18 ans",
+      "height": "1,75 m",
+      "photo": "https://miss-france.fr/media/optimized/c3f8cdab7b0ef536e5b9beab-960.webp"
+    },
+    {
+      "id": 23,
+      "region": "Miss Pays de la Loire",
+      "name": "Maëlle Hamon",
+      "age": "23 ans",
+      "height": "1,72 m",
+      "photo": "https://miss-france.fr/media/optimized/e9402b205ae760c620201b38-960.webp"
+    },
+    {
+      "id": 24,
+      "region": "Miss Picardie",
+      "name": "Marie Villez",
+      "age": "26 ans",
+      "height": "1,73 m",
+      "photo": "https://miss-france.fr/media/optimized/1a9e31b21c89fb3d3b761e95-960.webp"
+    },
+    {
+      "id": 25,
+      "region": "Miss Poitou-Charentes",
+      "name": "Mandy Goudal",
+      "age": "38 ans",
+      "height": "1,74 m",
+      "photo": "https://miss-france.fr/media/optimized/ac33ddc4afa6a5ed7066795e-960.webp"
+    },
+    {
+      "id": 26,
+      "region": "Miss Provence",
+      "name": "Ophélie Vitalbo",
+      "age": "28 ans",
+      "height": "1,71 m",
+      "photo": "https://miss-france.fr/media/optimized/4aac2a5cf14c93897a146f5a-960.webp"
+    },
+    {
+      "id": 27,
+      "region": "Miss Réunion",
+      "name": "Laetitia Roguet",
+      "age": "21 ans",
+      "height": "1,72 m",
+      "photo": "https://miss-france.fr/media/optimized/40a4a345907bb90d196ae51f-960.webp"
+    },
+    {
+      "id": 28,
+      "region": "Miss Constantino — Rhône-Alpes",
+      "name": "Julia Grid",
+      "age": "",
+      "height": "",
+      "photo": "https://miss-france.fr/media/optimized/8e412e8cb03ee508e875d3d3-960.webp"
+    },
+    {
+      "id": 29,
+      "region": "Miss Roussillon",
+      "name": "Juliette Gauthier",
+      "age": "23 ans",
+      "height": "1,74 m",
+      "photo": "https://miss-france.fr/media/optimized/445c33fb8cc302f6fc1f9cbb-960.webp"
+    },
+    {
+      "id": 30,
+      "region": "Miss Saint-Martin et Saint-Barthélemy",
+      "name": "Naïla Parotte",
+      "age": "22 ans",
+      "height": "1,83 m",
+      "photo": "https://miss-france.fr/media/optimized/1f6ca5688ade23549fcfe6cc-960.webp"
+    },
+    {
+      "id": 31,
+      "region": "Miss Tahiti",
+      "name": "Leia Diard",
+      "age": "22 ans",
+      "height": "1,72 m",
+      "photo": "https://miss-france.fr/media/optimized/95beaa219f3badd6a2051a8f-960.webp"
+    }
+  ],
+  "exportedAt": "2026-12-13T10:55:10.594Z"
+}
